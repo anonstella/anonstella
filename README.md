@@ -1,4 +1,43 @@
-## Hi there 👋
+# ✦ Silent
+
+`Silent` · `Anonstella`
+
+୨୧ ─────────────────────────────
+
+### 👓 Basic Information
+
+**Student · Programmer**
+
+♡ **Interests**
+Data Science & AI · Computer Science · Robotics
+
+♡ **Currently Learning**
+日本 (Japanese) · Machine Learning & AI
+
+♡ **Currently Building**
+— *(test period)*
+
+### 🛠 Specializes
+
+**Programming**
+C · Python · SQL · HTML · CSS · JS
+
+**Languages**
+TH · EN · JP *(learning)*
+
+**Tech I use**
+Git · VS Code · macOS · M4
+
+### 🩵 Personal Flavor
+
+🎧 Music · Hatsune Miku
+🎨 Art · 🎮 Games
+🇯🇵 Japanese · Japanese culture
+
+୨୧ ─────────────────────────────
+
+
+
 
 <!--
 **anonstella/anonstella** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
