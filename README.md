@@ -36,8 +36,9 @@ Git · VS Code · macOS · M4
 
 ୨୧ ─────────────────────────────
 
-
-
+### My Hackatime heatmap!
+![Heatmap](https://heatmap.shymike.dev/?id=77265&timezone=Asia/Bangkok
+)
 
 <!--
 **anonstella/anonstella** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
