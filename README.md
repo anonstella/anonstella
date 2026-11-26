@@ -22,6 +22,9 @@ Data Science & AI · Computer Science · Robotics
 **Programming**
 C · Python · SQL · HTML · CSS · JS
 
+**Learning**
+Rust · React
+
 **Languages**
 TH · EN · JP *(learning)*
 
