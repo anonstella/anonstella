@@ -9,7 +9,7 @@
 **Student · Programmer**
 
 ♡ **Interests**
-Data Science & AI · Computer Science · Robotics
+Data Science & AI · Computer Science and Engineering · Robotics
 
 ♡ **Currently Learning**
 日本 (Japanese) · Machine Learning & AI
